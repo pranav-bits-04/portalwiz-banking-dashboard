@@ -1,0 +1,6 @@
+{
+  "name": "PortalWiz Bank Account Management Dashboard",
+  "description": "Enterprise banking dashboard for account lifecycle management, transaction processing, analytics, and intelligent financial assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
