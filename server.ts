@@ -907,9 +907,10 @@ Business Rules & Policies:
     });
   }
 
-  app.listen(PORT, "0.0.0.0", () => {
-    console.log(`Enterprise Banking Server running on port ${PORT}`);
-  });
+ app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Enterprise Banking Server running on port ${PORT}`);
+  console.log(`Local: http://localhost:${PORT}`);
+});
 }
 
 startServer().catch((err) => {
